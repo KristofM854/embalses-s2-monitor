@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-11-26T14:02:35Z",
+  "updated_utc": "2026-11-29T03:07:00Z",
   "reservoirs": {
     "Hatillo": {
       "first_date": "2017-02-20",
-      "last_date": "2026-11-25",
-      "n_dates": 1046,
+      "last_date": "2026-11-28",
+      "n_dates": 1047,
       "n_dates_50pct_clear": 644,
-      "n_images": 789
+      "n_images": 790
     },
     "Valdesia": {
       "first_date": "2017-02-20",
