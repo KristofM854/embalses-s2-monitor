@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-08T05:11:50Z",
+  "updated_utc": "2026-12-09T04:53:56Z",
   "reservoirs": {
     "Hatillo": {
       "first_date": "2017-02-20",
-      "last_date": "2026-12-03",
-      "n_dates": 1050,
+      "last_date": "2026-12-08",
+      "n_dates": 1051,
       "n_dates_50pct_clear": 646,
       "n_images": 792
     },
