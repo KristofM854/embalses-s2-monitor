@@ -1,19 +1,19 @@
 {
-  "updated_utc": "2026-12-13T23:55:06Z",
+  "updated_utc": "2026-12-14T14:32:26Z",
   "reservoirs": {
     "Hatillo": {
       "first_date": "2017-02-20",
-      "last_date": "2026-12-10",
-      "n_dates": 1052,
+      "last_date": "2026-12-13",
+      "n_dates": 1053,
       "n_dates_50pct_clear": 647,
       "n_images": 793
     },
     "Valdesia": {
       "first_date": "2017-02-20",
-      "last_date": "2026-12-10",
-      "n_dates": 1004,
-      "n_dates_50pct_clear": 614,
-      "n_images": 746
+      "last_date": "2026-12-13",
+      "n_dates": 1005,
+      "n_dates_50pct_clear": 615,
+      "n_images": 747
     }
   }
 }
