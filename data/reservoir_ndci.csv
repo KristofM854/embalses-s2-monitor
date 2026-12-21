@@ -1,4 +1,4 @@
-# Sentinel-2 NDCI, Valdesia y Hatillo. Updated / Actualizado: 2026-12-21 00:48 UTC
+# Sentinel-2 NDCI, Valdesia y Hatillo. Updated / Actualizado: 2026-12-21 08:30 UTC
 # Lines starting with # are metadata / Las líneas que empiezan con # son metadatos.
 # Dataset: Sentinel-2 chlorophyll indicator (NDCI) for the Valdesia and Hatillo reservoirs, Dominican Republic. One row per reservoir and satellite image.
 # Datos: Indicador de clorofila (NDCI) de Sentinel-2 para los embalses Valdesia y Hatillo, República Dominicana. Una fila por embalse e imagen de satélite.
@@ -2107,3 +2107,4 @@ Valdesia,2026-12-10,-0.1058,-0.0197,-0.097,0.0102,0.0009,0.0122,0.0049,0.0198,12
 Valdesia,2026-12-13,-0.0526,0.0175,-0.0474,0.0132,0.0001,0.0162,0.0112,0.0335,8009,13019,0.6152,20261213T152651_20261213T152652_T19QCA
 Valdesia,2026-12-15,-0.0063,0.0221,-0.0053,0.0019,0.0,0.0388,0.0365,0.0149,538,13019,0.0413,20261215T151719_20261215T151720_T19QCA
 Valdesia,2026-12-18,-0.0527,0.0136,-0.0527,0.0034,0.0,0.0087,0.0055,0.0,13019,13019,1.0,20261218T152659_20261218T152729_T19QCA
+Valdesia,2026-12-20,0.04,0.0752,0.0394,0.019,0.0001,0.0194,0.029,0.0012,13019,13019,1.0,20261220T151721_20261220T151720_T19QCA
