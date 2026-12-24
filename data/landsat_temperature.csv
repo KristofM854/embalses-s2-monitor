@@ -1,4 +1,4 @@
-# Landsat 8/9 water surface temperature, Valdesia y Hatillo. Updated / Actualizado: 2026-12-23 20:26 UTC
+# Landsat 8/9 water surface temperature, Valdesia y Hatillo. Updated / Actualizado: 2026-12-24 02:29 UTC
 # Lines starting with # are metadata / Las líneas que empiezan con # son metadatos.
 # Dataset: Water surface temperature from Landsat 8/9 for the Valdesia and Hatillo reservoirs. One row per reservoir and Landsat image.
 # Datos: Temperatura de la superficie del agua de Landsat 8/9 para los embalses Valdesia y Hatillo. Una fila por embalse e imagen Landsat.
@@ -374,6 +374,7 @@ Hatillo,2026-11-11,29.89,30.24,30.51,6054,17714,0.3418,LANDSAT_8,LC08_L2SP_00704
 Hatillo,2026-11-19,29.78,30.97,31.91,16571,17714,0.9355,LANDSAT_9,LC09_L2SP_007047_20261119_20261120_02_T1
 Hatillo,2026-11-27,27.72,28.03,28.66,9428,17714,0.5322,LANDSAT_8,LC08_L2SP_007047_20261127_20261208_02_T1
 Hatillo,2026-12-05,28.71,28.97,29.45,408,17714,0.023,LANDSAT_9,LC09_L2SP_007047_20261205_20261206_02_T1
+Hatillo,2026-12-21,24.39,25.46,25.98,640,17714,0.0361,LANDSAT_9,LC09_L2SP_007047_20261221_20261222_02_T1
 Valdesia,2013-04-29,28.45,29.16,29.99,2492,3813,0.6536,LANDSAT_8,LC08_L2SP_007047_20130429_20200912_02_T1
 Valdesia,2013-05-15,28.54,29.31,29.87,1046,3813,0.2743,LANDSAT_8,LC08_L2SP_007047_20130515_20200913_02_T1
 Valdesia,2013-05-31,26.58,26.93,27.07,51,3813,0.0134,LANDSAT_8,LC08_L2SP_007047_20130531_20200913_02_T1
